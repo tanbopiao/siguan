@@ -1,0 +1,9 @@
+[project]
+name = "siguan"
+version = "0.1.0"
+description = "司关（关口预检，风险不入）"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
