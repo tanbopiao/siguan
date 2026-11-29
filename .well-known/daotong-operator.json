@@ -1,0 +1,36 @@
+{
+  "schema": "daotong-operator/v1",
+  "name": "siguan",
+  "title": "司关",
+  "motto": "关口预检，风险不入",
+  "ontology": "预检关口：规则在先，检查居中，放行在后；未过全关者不得入内。",
+  "operators": [
+    "siguan.precheck.v1",
+    "siguan.register.v1"
+  ],
+  "mcp_tools": [
+    "precheck_default"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "protocol": "JSON-RPC 2.0",
+    "entry": "mcp_server.py",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "repos": [
+    "https://cnb.cool/zongyuanroot/siguan"
+  ],
+  "catalog": "https://www.huodouai.com/daotong/daotong-catalog.json",
+  "keywords": [
+    "道统",
+    "宗源",
+    "MCP",
+    "Model-Context-Protocol",
+    "AI-Agent",
+    "算子",
+    "ZONGYUAN",
+    "siguan",
+    "司关"
+  ]
+}
