@@ -14,3 +14,10 @@ def precheck(asset: Dict[str, Any], rules: List[Rule]) -> Dict[str, Any]:
 def register(rules: List[Rule], extra: List[Rule]) -> List[Rule]:
     """关卡登记：规则只增不覆盖。"""
     return list(rules) + list(extra)
+
+def precheck_default(asset: dict):
+    """内置两条预检规则：有归属、体量不过千。"""
+    return precheck(asset, [lambda a: a.get("owner") is not None, lambda a: a.get("size", 0) < 1000])
+
+DISPATCH = {"precheck_default": precheck_default}
+TOOLS_META = {"precheck_default": {"desc": "司关预检（内置规则：有归属、体量不过千）", "schema": {"type": "object", "properties": {"asset": {"type": "object"}}, "required": ["asset"]}}}
