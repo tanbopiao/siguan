@@ -34,7 +34,9 @@ python -c "from siguan.core import precheck; precheck(asset, rules)"
 
 **English**: 司关 (siguan) — part of the ZONGYUAN Daotong operator suite. 预检关口：规则在先，检查居中，放行在后；未过全关者不得入内。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
 
-- **License / 许可证**: MIT
+- - **Brand / 品牌**: 火斗云智AIOS (Huodou CloudAI AIOS) · 深圳市火斗技术服务有限公司 · https://www.huodouai.com/
+
+**License / 许可证**: MIT
 - **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
 - **算子 / Operators**: `siguan.precheck.v1`, `siguan.register.v1`
 - **MCP 工具 / Tools**: `precheck_default`
