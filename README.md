@@ -60,3 +60,15 @@ python -c "from siguan.core import precheck; precheck(asset, rules)"
 
 <p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
 <!-- PORTAL:END -->
+
+
+## FAQ
+
+**What is siguan?**
+司关 siguan (siguan) — 预检关口：一切资产入册前必经关卡；规则在先，检查居中，放行在后. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
